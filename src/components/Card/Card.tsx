@@ -7,7 +7,7 @@ export default function Card({ card, onClick }: CardProps) {
       className={`${styles.container} ${card.isHidden && styles.hidden}`}
       onClick={() => onClick(card.id)}
     >
-      {!card.isHidden && <p>{card.text}</p>}
+      {!card.isHidden && <img src={card.picture} />}
     </div>
   );
 }

@@ -35,7 +35,7 @@ export default function Board() {
 
     setTimeout(() => {
       if (has2CardsOpen) {
-        if (visibleCards[0].text === visibleCards[1].text) {
+        if (visibleCards[0].name === visibleCards[1].name) {
           setKnownCardIds((prev) => [
             ...prev,
             visibleCards[0].id,

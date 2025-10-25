@@ -1,5 +1,6 @@
 export type Card = {
   id: number;
-  text: string;
+  picture: string;
+  name: string;
   isHidden: boolean;
 };
