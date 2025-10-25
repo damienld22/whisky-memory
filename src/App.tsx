@@ -1,7 +1,8 @@
 import "./App.css";
+import Board from "./components/Board/Board";
 
 function App() {
-  return <h1>Hello world</h1>;
+  return <Board />;
 }
 
 export default App;
