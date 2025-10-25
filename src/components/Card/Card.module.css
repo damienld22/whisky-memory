@@ -9,3 +9,7 @@
   margin: 2rem;
   background-color: bisque;
 }
+
+.hidden {
+  background-color: grey;
+}
